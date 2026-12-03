@@ -1,0 +1,10 @@
+.titre{
+    color: rgb(255, 80, 80);
+}
+body { font-family: system-ui, sans-serif; margin: 2rem; }
+.produit { padding: .3rem 0; }
+.rupture { color: #b00020; text-decoration: line-through; }
+.mis-en-avant { color: #b45309; }
+.cache { display: none; }
+table { border-collapse: collapse; margin-top: 1rem; }
+th, td { border: 1px solid #999; padding: .4rem .8rem; text-align: left; }

@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5%;
+    border-radius: 7px;
+    height: 40%;
+    box-shadow: 0 0 3px #00000093;
+}
+
+.container h2{
+    padding-bottom: 15px;
+}
+.box{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(121, 121, 255);
+}
+.box input{
+    width: 70%;
+    font-size: 35px;
+    text-align: center;
+    outline: none;
+    border: 0;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+.box input:focus{
+    box-shadow: 0 0 10px rgb(81, 81, 255);
+}
+.box button{
+    width: 20%;
+    font-size: 35px;
+    outline: none;
+    border: 0;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    color: #fff;
+    cursor: pointer;
+    background-color: rgb(81, 81, 255);
+}
+
+.class_recommencer{
+    margin-top: 15px;
+    display: none;
+    animation: animate 0.7s ease ;
+}
+@keyframes animate{
+    from{
+        scale: 0;
+    }to{
+        scale: 1;
+    }
+}
+.class_recommencer a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 35px;
+    border-radius: 30px;
+    padding: 10px;
+    background-color: rgb(81, 81, 255);
+}
+
+.error{
+    color: rgb(255, 95, 95);
+    padding-bottom: 5px;
+}
+.success{
+    color: rgb(81, 183, 81);
+    padding-bottom: 5px;
+}

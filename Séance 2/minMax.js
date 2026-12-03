@@ -1,10 +1,15 @@
-var j;
-for (let i = 1; i <= 10; i++){
-    if (i==1) {
-    j = i;
-    }
-    if (i<j) {
-        console.log("Max:",j);
-    }
+let val = (1*7)%11;
+let min = val;
+let max = val;
 
+for (let i = 0; i <= 10; i++) {
+   val = (i*7)%11;
+    
+   if (val<min) {
+        min = val;
+   }
+   if (val>max) {
+        max = val;
+   }   
 }
+ console.log("Max: ",max," Min: ",min);
