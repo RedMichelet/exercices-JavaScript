@@ -1,0 +1,158 @@
+/* Réinitialisation et police globale */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Conteneur principal (le formulaire) */
+#form-tache {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Note : Comme votre JS utilise form.prepend(btn), le bouton "Ajouter" 
+   est avant l'input dans le HTML. La propriété "order" permet de les 
+   remettre visuellement dans le bon sens (Input à gauche, Bouton à droite). */
+#titre-tache {
+    order: 1;
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #e1e4e8;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#titre-tache:focus {
+    border-color: #007bff;
+}
+
+/* Bouton "Ajouter" */
+#form-tache > button[type="submit"] {
+    order: 2;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#form-tache > button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Message d'erreur */
+#erreur-tache {
+    order: 3;
+    width: 100%;
+    font-size: 14px;
+    min-height: 20px; /* Évite que la page saute quand l'erreur apparaît */
+}
+
+.error {
+    color: #dc3545;
+    font-weight: 500;
+}
+
+/* Liste des tâches */
+#liste-taches {
+    order: 4;
+    width: 100%;
+    list-style: none;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Élément individuel de la liste */
+#liste-taches li {
+    background-color: #f8f9fa;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: #333;
+    word-break: break-word;
+}
+
+/* Style commun pour les petits boutons d'action */
+#liste-taches li button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+    color: white;
+}
+
+#liste-taches li button:hover {
+    opacity: 0.85;
+}
+
+#liste-taches li button:active {
+    transform: scale(0.96);
+}
+
+/* Bouton Terminée / Annuler (selon vos classes JS) */
+.termineeFalse {
+    margin-left: auto; /* Pousse tous les boutons vers la droite */
+    background-color: #28a745; /* Vert */
+}
+
+.termineeTrue {
+    margin-left: auto;
+    background-color: #6c757d; /* Gris */
+}
+
+/* Bouton Modifier (2ème bouton dans le li) */
+#liste-taches li button:nth-of-type(2) {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+/* Bouton Supprimer (3ème bouton dans le li) */
+#liste-taches li button:nth-of-type(3) {
+    background-color: #dc3545;
+}
+
+/* Compteur en bas */
+#compteur-taches {
+    order: 5;
+    width: 100%;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e1e4e8;
+    text-align: right;
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+}

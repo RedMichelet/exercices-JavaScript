@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice de synthèse (fil rouge, travail personnel) 
+        "projet-produits/ (version localStorage)"
+    </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="produits.js" defer></script>
+    <script src="catalogue.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div id="global-container" class="global-container">
+        <div id="form-container">
+                <h2>AJOUT PRODUIT :</h2>
+                <form id="form-produit" novalidate>
+                    <p>
+                        <label for="produit">Produit : </label>
+                        <input id="produit" name="produit">
+                        <span class="erreur" id="erreur-produit"></span>
+                    </p>
+                    
+                    <p>
+                        <label for="prix">Prix : </label>
+                        <input type="number" id="prix" name="prix" value="0">
+                        <span class="erreur" id="erreur-prix"></span>
+                    </p>
+
+                    <p>
+                        <label for="quantite">Quantité : </label>
+                        <input type="number" id="quantite" name="quantite" value="0">
+                        <span class="erreur" id="erreur-quantite"></span>
+                    </p>
+                    
+                    <p>
+                        <label for="categorie">Catégorie : </label>
+                        <input id="categorie" name="categorie">
+                        <span class="erreur" id="erreur-categorie"></span>
+                    </p>
+                    <div class="form-actions">
+                        <button id="idBtn" type="submit">Ajout</button>
+                        <button id="btnAnnuler" type="button" style="display: none;">Annuler</button>
+                
+                    </div>
+                </form>
+                <p id="resultat"></p>
+        </div>
+        <div id="box">
+            <div id="box-search">
+                <h2 id="compteur">Résultat : <span></span></h2>
+                <label for="search"></label>
+                <input type="text" name="search" id="search" placeholder="rechercher...">
+                <select id="select-categorie">
+                    <option value="" disabled></option>
+                    <option value="Tous">Tous</option>
+                </select>
+            </div>
+            <div id="array-container">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>date en JavaScript</title>
+    <script>
+function funcTomorrow(date, day) {
+    const newDate = new Date(date.getTime());
+    newDate.setDate(newDate.getDate() + day);
+    return newDate;
+}
+
+const today = new Date();
+const tomorrow = funcTomorrow(today, 1)
+console.log(today,"\n", tomorrow);
+
+        
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

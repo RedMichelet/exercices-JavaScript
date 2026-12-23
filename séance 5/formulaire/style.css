@@ -1,6 +1,6 @@
 body { font-family: system-ui, sans-serif; margin: 2rem; max-width: 40rem; }
 .erreur { color: #ff3d61; font-size: .9rem; margin-left: .5rem; }
-.succes { color: #28ff33; font-size: .9rem; margin-left: .5rem; }
+.succes { color: #40bb46; font-size: .9rem; margin-left: .5rem; }
 input.invalide { border: 2px solid #b00020; }
 .terminee { text-decoration: line-through; color: #777; }
 li { margin: .4rem 0; }
